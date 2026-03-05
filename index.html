@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chhattrasingh Dahiya</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    z-index:1000;
+}
+
+header h2{
+    color:#00f2ff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00f2ff;
+}
+
+section{
+    padding:100px 20px;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero{
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+}
+
+.hero h1{
+    font-size:45px;
+    letter-spacing:2px;
+}
+
+.hero span{
+    color:#00f2ff;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:18px;
+    opacity:0.8;
+}
+
+.btn{
+    margin-top:30px;
+    padding:12px 25px;
+    background:#00f2ff;
+    color:black;
+    border:none;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin-top:40px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:20px 30px;
+    border-radius:15px;
+    transition:0.3s;
+    border:1px solid #222;
+}
+
+.card:hover{
+    border:1px solid #00f2ff;
+    transform:translateY(-5px);
+}
+
+footer{
+    padding:20px;
+    text-align:center;
+    background:#000;
+    font-size:14px;
+    opacity:0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>CHHATTRASINGH</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#connect">Connect</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>CHHATTRASINGH <span>Dahiya R. Rajput</span></h1>
+    <p>Simple but Dangerous | Strong Mindset</p>
+    <p>I believe in discipline, clarity, and silent growth.</p>
+    <a href="https://instagram.com/chhattrasingh_8" target="_blank" class="btn">Follow on Instagram</a>
+</section>
+
+<section id="about">
+    <h1>Who Am I?</h1>
+    <p style="max-width:700px; margin-top:30px; opacity:0.8;">
+        Hi, I’m Chhattrasingh Dahiya. I believe in building strength from within.
+        No fake attitude, no unnecessary noise — just focus, discipline, and growth.
+        I am passionate about creativity, digital skills, and self-improvement.
+        My goal is to build a powerful personal brand and grow mentally and financially.
+    </p>
+</section>
+
+<section id="hobbies">
+    <h1>What I Love</h1>
+    <div class="card-container">
+        <div class="card">🎨 Art & Craft</div>
+        <div class="card">⚽ Football</div>
+        <div class="card">🎬 Content Creation</div>
+        <div class="card">🧠 Learning New Skills</div>
+        <div class="card">💪 Self-Improvement</div>
+    </div>
+</section>
+
+<section id="connect">
+    <h1>Connect With Me</h1>
+    <p style="margin-top:20px; opacity:0.8;">📍 Rajasthan, India</p>
+    <a href="https://instagram.com/chhattrasingh_8" target="_blank" class="btn">Instagram @chhattrasingh_8</a>
+</section>
+
+<footer>
+    Built with Discipline & Vision – © 2026 Chhattrasingh
+</footer>
+
+</body>
+</html>
